@@ -1,0 +1,47 @@
+日本向けDFA-2000アプリケーションユーザーマニュアル（Application User Manual)
+# 1. COM検索, RTK Device選択
+## 1.1 COM検索
+新規タブレットに初めてDFA-2000 S/Wを設置する場合など、COMが未設定の場合、行う。
+### 1.1.1 RTK端末の電源On(ドローンから電源が入ったら、ドローンの電源をOnにする)
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/497ba2fb-24e5-490a-8a13-04357af6e2b2)
+### 1.1.2 検索開始
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/4d009507-3ef6-40b5-8d65-dd27c1c8a2b1)
+
+## 1.2 RTK Device選択
+### 1.2.1 使用中の端末(RTK Device)確認
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/e3405e51-1f6e-468c-8afa-b6ac24c298b6)
+SMC-2000
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/97e4b1d3-11c3-4e18-a260-6336b913b06b)
+SynRTK
+### 1.2.2 設定表示
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/b6d70b3a-d83a-4619-a71c-35796ec07451)
+### 1.2.3 端末(RTK Device)選択
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/dc5cd376-623a-4987-a7f0-620efaa58ab3)
+
+# 2 NTRIP設定およびRTK Fixed確認
+NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。 
+但し、NTRIP設定は一度行えば、COM接続時、以前の接続情報に自動接続する。
+## 2.1 COM接続
+
+## 2.2 NTRIP設定表示
+
+## 2.3 NTRIPアカウントを入力し、Mount Point Listを表示
+
+## 2.4 Mount Pointに接続
+
+## 2.5 FIX Mode値がRTK Fixedになるまで待機
+
+# 3 飛行試験場の設定
+## 3.1 COM接続し、RTK Fixed状態になることを確認
+
+## 3.2 GPSアンテナの設定（Dual Mode)
+SMC+搭載のデュアルモードの場合、ドローンのアンテナ位置を設定すれば、設定値を利用しドローン 
+の中心位置を計算する。
+
+## 3.3 設定画面で「位置設定を開始」ボタンをクリック
+
+## 3.4 H地点設定
+
+## 3.5 A地点設定
+
+## 3.6 残りの地点は自動設定
