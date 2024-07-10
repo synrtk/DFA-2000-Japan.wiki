@@ -86,7 +86,6 @@ SMC+搭載のデュアルモードの場合、ドローンのアンテナ位置�
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/28d895a1-7715-4a22-aa72-6fb532b4c3de)
 
 # 6 インストールファイルのダウンロード
-## 6.1 インストールファイルのダウンロード
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/ff1a6226-ebda-48e2-9c90-c5086719449b)
 |![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/cc348b6c-462b-4b34-a16d-65df46786ba7)|
 |:---:|
