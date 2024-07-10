@@ -13,7 +13,7 @@
 ### 1.2.2 端末(RTK Device)選択
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/dc5cd376-623a-4987-a7f0-620efaa58ab3)
 
-|![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/e3405e51-1f6e-468c-8afa-b6ac24c298b6)|![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/97e4b1d3-11c3-4e18-a260-6336b913b06b)|
+|![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/789a6d5b-1d7d-4fe5-8aea-08f99ea2c7c2)|![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/ebfeaeab-f058-4863-9474-aa08e4048b5e)|
 |:---:|:---:|
 |SMC-2000|SynRTK|
 
