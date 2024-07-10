@@ -13,9 +13,10 @@
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/9bfa7342-424a-4d6d-9735-5b5d15bfd851)
 ### 1.2.3 端末(RTK Device)選択
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/dc5cd376-623a-4987-a7f0-620efaa58ab3)
+
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/e3405e51-1f6e-468c-8afa-b6ac24c298b6)|![image]
 (https://github.com/synrtk/DFA-2000-Japan/assets/149472847/97e4b1d3-11c3-4e18-a260-6336b913b06b)|
----|---|
+---|---|---|
 # 2 NTRIP設定およびRTK Fixed確認
 NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。 
 但し、NTRIP設定は一度行えば、COM接続時、以前の接続情報に自動接続する。
