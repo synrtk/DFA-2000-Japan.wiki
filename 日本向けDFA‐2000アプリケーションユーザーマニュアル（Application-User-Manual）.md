@@ -38,33 +38,50 @@ NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。
 
 # 3 飛行試験場の設定
 ## 3.1 COM接続し、RTK Fixed状態になることを確認
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/e2e6d815-26f0-4959-89ee-566ca6f02f24)
 
 ## 3.2 GPSアンテナの設定（Dual Mode)
 SMC+搭載のデュアルモードの場合、ドローンのアンテナ位置を設定すれば、設定値を利用しドローン 
 の中心位置を計算する。
 
 ## 3.3 設定画面で「位置設定を開始」ボタンをクリック
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/fc2cbd11-9415-4cd5-b939-e08ba127dc6f)
 
 ## 3.4 H地点設定
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/d7ffa90f-a66b-401a-a1e3-fb8d94af7465)
 
 ## 3.5 A地点設定
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/45e4c597-8125-4f6a-995e-2cd4a8599d9e)
 
 ## 3.6 残りの地点は自動設定
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/48d9ca94-19c6-4c23-b572-6040a3f85ff0)
 
 ## 3.7 完了
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/9827de5a-8cc8-4d7c-ad47-05422c18d47b)
 
 # 4 ドローンコース飛行
 ## 4.1 COM接続し、RTK Fixed状態になることを確認
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/f77d08b8-871e-415e-8a33-d4846d6f1a0c)
 
 ## 4.2 コース選択およびトラッキング開始
 ### 4.2.1 コースリスト表示
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/aad134c4-df76-4fa3-9962-1ed754958e44)
 ### 4.2.2 コース選択
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/31b84956-d749-47dd-b139-60e1e3df130c)
 ### 4.2.3 ドローントラッキング開始
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/2628e5b3-472a-45eb-8596-ded724d2349f)
 
 ## 4.3 ドローン飛行
 ### 4.3.1 高度Reset
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/a591c991-9f83-40e8-b9d9-d5ad3a4b63a2)
+
 ### 4.3.2 ドローン位置および高度・経路を確認
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/c5e4e1d5-292b-44fb-a0d1-3a7cf01a39bb)
+
 ### 4.3.3 縦断面でドローンの高度・経路を確認
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/bf6a865a-0203-4015-b24a-40a272ac2be1)
+
 
 # 5 飛行試験場のプリセット
 ## 5.1 飛行試験場の変更/削除/新規作成/書き出し(Export)/読み込み(Import)
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/28d895a1-7715-4a22-aa72-6fb532b4c3de)
