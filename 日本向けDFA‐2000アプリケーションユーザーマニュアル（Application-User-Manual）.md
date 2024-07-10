@@ -8,17 +8,14 @@
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/4d009507-3ef6-40b5-8d65-dd27c1c8a2b1)
 
 ## 1.2 RTK Device選択
-### 1.2.1 使用中の端末(RTK Device)確認
-### 1.2.2 設定表示
+### 1.2.1 設定表示
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/9bfa7342-424a-4d6d-9735-5b5d15bfd851)
-### 1.2.3 端末(RTK Device)選択
+### 1.2.2 端末(RTK Device)選択
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/dc5cd376-623a-4987-a7f0-620efaa58ab3)
 
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/e3405e51-1f6e-468c-8afa-b6ac24c298b6)
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/97e4b1d3-11c3-4e18-a260-6336b913b06b)
-
-![image](https://github.com/synrtk/SynRTK/assets/149472847/043ef82f-a79c-4c77-bad1-b36c2da87000)|![image](https://github.com/synrtk/SynRTK/assets/149472847/baa21ae1-bd4d-49e9-9cd3-81eb3f165da9)|![image](https://github.com/synrtk/SynRTK/assets/149472847/ad0a9724-20c4-4f9b-9362-1452a023a92d)
----|---|---|
+|![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/e3405e51-1f6e-468c-8afa-b6ac24c298b6)|![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/97e4b1d3-11c3-4e18-a260-6336b913b06b)|
+|:---:|:---:|
+|SMC-2000|SynRTK|
 
 # 2 NTRIP設定およびRTK Fixed確認
 NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。 
