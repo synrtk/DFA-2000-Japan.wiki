@@ -17,7 +17,8 @@
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/e3405e51-1f6e-468c-8afa-b6ac24c298b6)
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/97e4b1d3-11c3-4e18-a260-6336b913b06b)
 
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/e3405e51-1f6e-468c-8afa-b6ac24c298b6)|![image](https://github.com/synrtk/SynRTK/assets/149472847/0f4115b0-88f8-446f-8f0a-da95b43fd6a8)|![image](https://github.com/synrtk/SynRTK/assets/149472847/69acbbca-cf55-4a73-9125-571b11476281)|
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/e3405e51-1f6e-468c-8afa-b6ac24c298b6)|![image]
+(https://github.com/synrtk/DFA-2000-Japan/assets/149472847/97e4b1d3-11c3-4e18-a260-6336b913b06b)|![image](https://github.com/synrtk/SynRTK/assets/149472847/69acbbca-cf55-4a73-9125-571b11476281)|
 ---|---|---|
 # 2 NTRIP設定およびRTK Fixed確認
 NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。 
