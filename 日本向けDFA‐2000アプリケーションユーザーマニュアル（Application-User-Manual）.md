@@ -22,14 +22,19 @@ SynRTK
 NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。 
 但し、NTRIP設定は一度行えば、COM接続時、以前の接続情報に自動接続する。
 ## 2.1 COM接続
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/d9531696-082a-438d-8768-dc4f34cfeb5b)
 
 ## 2.2 NTRIP設定表示
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/0d620e85-6e14-4d54-822b-238ac48fc205)
 
 ## 2.3 NTRIPアカウントを入力し、Mount Point Listを表示
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/f6fe603e-979a-460e-b0d7-dc3ce400c416)
 
 ## 2.4 Mount Pointに接続
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/c3026c02-bacf-4e7e-8ff7-7ecc3ca1f55d)
 
 ## 2.5 FIX Mode値がRTK Fixedになるまで待機
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/12d2775a-d2fa-4f5e-8a89-23136105e50b)
 
 # 3 飛行試験場の設定
 ## 3.1 COM接続し、RTK Fixed状態になることを確認
