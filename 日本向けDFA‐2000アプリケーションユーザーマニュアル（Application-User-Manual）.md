@@ -14,7 +14,7 @@ SMC-2000
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/97e4b1d3-11c3-4e18-a260-6336b913b06b)
 SynRTK
 ### 1.2.2 設定表示
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/b6d70b3a-d83a-4619-a71c-35796ec07451)
+![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/9bfa7342-424a-4d6d-9735-5b5d15bfd851)
 ### 1.2.3 端末(RTK Device)選択
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/dc5cd376-623a-4987-a7f0-620efaa58ab3)
 
