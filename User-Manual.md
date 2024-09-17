@@ -1,5 +1,26 @@
 # DFA-2000 Application User Manual
 
+# Installing the telemetry driver
+To use Telemetry on a Windows PC, please install the following driver.
+
+[CDM212364_Setup.zip](https://github.com/user-attachments/files/17029803/CDM212364_Setup.zip)
+
+Click the link above to download, unzip it.
+
+And run the following file and proceed with the installation process.
+
+![image](https://github.com/user-attachments/assets/b314ea7f-fb4d-42b5-8d4f-20d8b8f9f9d7)
+
+Once the installation is complete,
+
+DFA-2000 will recognize it when you plug Telemetry into your Windows PC.
+
+The COM count value in the following figure is greater than 0.
+
+(It will be normally 1.)
+
+![image](https://github.com/user-attachments/assets/94dc1ee9-fad3-47ff-bbca-a4852a5a3d32)
+
 # 1. COM検索, RTK Device選択
 ## 1.1 COM検索
 新規タブレットに初めてDFA-2000 S/Wを設置する場合など、COMが未設定の場合、行う。
@@ -100,7 +121,4 @@ SMC+搭載のデュアルモードの場合、ドローンのアンテナ位置�
 
 ![image](https://github.com/user-attachments/assets/a3651d7d-b5e8-458a-9439-15d7797795b6)
 
-# 7 Telemetry Driver for Windows
-
-[CDM212364_Setup.zip](https://github.com/user-attachments/files/17029803/CDM212364_Setup.zip)
 
