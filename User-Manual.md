@@ -15,7 +15,7 @@ Once the installation is complete,
 
 DFA-2000 will recognize it when you plug Telemetry into your Windows PC.
 
-The COM count value in the following figure is greater than 0.
+The COM count value in the following figure will be greater than 0.
 
 (It will be normally 1.)
 
