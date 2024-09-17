@@ -100,7 +100,7 @@ SMC+搭載のデュアルモードの場合、ドローンのアンテナ位置�
 
 ![image](https://github.com/user-attachments/assets/a3651d7d-b5e8-458a-9439-15d7797795b6)
 
-# 7 Telemetry Driver for Computers
+# 7 Telemetry Driver for Windows
 
 [CDM212364_Setup.zip](https://github.com/user-attachments/files/17029803/CDM212364_Setup.zip)
 
