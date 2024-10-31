@@ -30,7 +30,7 @@
 
 (The COM count value in the following figure will be greater than 0. It will be normally 1.)
 
-![image](https://github.com/user-attachments/assets/94dc1ee9-fad3-47ff-bbca-a4852a5a3d32)
+![image](https://github.com/user-attachments/assets/602d4d97-56ae-48ee-85cf-4a9857f9d854)
 
 # 1. COM検索, RTK Device選択
 ## 1.1 COM検索
