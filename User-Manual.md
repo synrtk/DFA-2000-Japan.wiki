@@ -1,26 +1,33 @@
 # DFA-2000 Application User Manual
 
-# テレメトリードライバーのインストール (Installing the telemetry driver)
+# テレメトリードライバーのインストール
+# (Installing the telemetry driver)
 ノートパソコンあるいは、デスクトップパソコンでテレメトリーを利用するためには、次のドライバーをインストールする。
+
 (To use Telemetry on a Windows PC, please install the following driver.)
 
 [CDM212364_Setup.zip](https://github.com/user-attachments/files/17029803/CDM212364_Setup.zip)
 
 上記のリンクをクリックし、ファイルをダウンロードし、解凍する。
+
 (Click the link above to download, unzip it.)
 
 その後、次のファイルでドライバーをインストールする。
+
 (And run the following file and proceed with the installation process.)
 
 ![image](https://github.com/user-attachments/assets/b314ea7f-fb4d-42b5-8d4f-20d8b8f9f9d7)
 
 インストールが完了してから、
+
 (Once the installation is complete,)
 
 テレメトリーをノートパソコンやデスクトップに繋げると、DFA-2000が認識できる。
+
 (DFA-2000 will recognize it when you plug Telemetry into your Windows PC.)
 
 次のイメージでCOMの数が0よりは多いことが確認できる。（普通は「1」と表示される）
+
 (The COM count value in the following figure will be greater than 0. It will be normally 1.)
 
 ![image](https://github.com/user-attachments/assets/94dc1ee9-fad3-47ff-bbca-a4852a5a3d32)
