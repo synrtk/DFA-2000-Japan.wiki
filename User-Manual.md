@@ -70,11 +70,12 @@ NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。
 ![image](https://github.com/user-attachments/assets/d5739996-3c4f-47fa-af32-ea8be584baf7)
 
 ## 3.2 GPSアンテナの設定（Dual Mode)
-SMC+搭載のデュアルモードの場合、ドローンのアンテナ位置を設定すれば、設定値を利用しドローン 
+デュアルモードの場合、ドローンのアンテナ位置を設定すれば、設定値を利用しドローン 
 の中心位置を計算する。
+![image](https://github.com/user-attachments/assets/f9ddd8ca-c99d-4398-9dbb-d3d71ed32a1f)
 
 ## 3.3 設定画面で「位置設定を開始」ボタンをクリック
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/fc2cbd11-9415-4cd5-b939-e08ba127dc6f)
+![image](https://github.com/user-attachments/assets/a8d44a6a-90c6-425f-aa9a-bb2097fc7c0a)
 
 ## 3.4 H地点設定
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/d7ffa90f-a66b-401a-a1e3-fb8d94af7465)
