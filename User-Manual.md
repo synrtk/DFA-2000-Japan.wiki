@@ -38,7 +38,7 @@
 ### 1.1.1 RTK端末の電源On(ドローンから電源が入ったら、ドローンの電源をOnにする)
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/497ba2fb-24e5-490a-8a13-04357af6e2b2)
 ### 1.1.2 検索開始
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/4d009507-3ef6-40b5-8d65-dd27c1c8a2b1)
+![image](https://github.com/user-attachments/assets/1c37f7c0-3e48-42d7-b031-bbe40241bf81)
 
 ## 1.2 RTK Device, Single/Dual選択
 ### 1.2.1 設定クリック
@@ -54,16 +54,16 @@
 NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。 
 但し、NTRIP設定は一度行えば、COM接続時、以前の接続情報に自動接続する。
 ## 2.1 COM接続
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/d9531696-082a-438d-8768-dc4f34cfeb5b)
+![image](https://github.com/user-attachments/assets/0b429e83-b33f-4451-a611-fd21927eb92c)
 
 ## 2.2 NTRIP設定表示
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/0d620e85-6e14-4d54-822b-238ac48fc205)
+![image](https://github.com/user-attachments/assets/d68cbc22-b9ab-4f97-ad05-9a289afe01a4)
 
 ## 2.3 NTRIPアカウントを入力し、Mount Point Listを表示
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/f6fe603e-979a-460e-b0d7-dc3ce400c416)
+![image](https://github.com/user-attachments/assets/6a2d1a36-5978-42b8-a753-a5b843f1e55c)
 
 ## 2.4 Mount Pointに接続
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/c3026c02-bacf-4e7e-8ff7-7ecc3ca1f55d)
+![image](https://github.com/user-attachments/assets/c2657fda-c352-4a52-bc96-140a27f39fd4)
 
 ## 2.5 FIX Mode値がRTK Fixedになるまで待機
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/12d2775a-d2fa-4f5e-8a89-23136105e50b)
