@@ -65,9 +65,6 @@ NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。
 ## 2.4 Mount Pointに接続
 ![image](https://github.com/user-attachments/assets/c2657fda-c352-4a52-bc96-140a27f39fd4)
 
-## 2.5 FIX Mode値がRTK Fixedになるまで待機
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/12d2775a-d2fa-4f5e-8a89-23136105e50b)
-
 # 3 飛行試験場の設定
 ## 3.1 COM接続し、RTK Fixed状態になることを確認
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/e2e6d815-26f0-4959-89ee-566ca6f02f24)
