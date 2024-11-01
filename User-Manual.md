@@ -91,15 +91,17 @@ NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。
 
 # 4 ドローンコース飛行
 ## 4.1 COM接続し、RTK Fixed状態になることを確認
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/f77d08b8-871e-415e-8a33-d4846d6f1a0c)
+![image](https://github.com/user-attachments/assets/09e316af-a92f-40b5-aaff-dcbfc0bbdfca)
 
 ## 4.2 コース選択およびトラッキング開始
 ### 4.2.1 コースリスト表示
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/aad134c4-df76-4fa3-9962-1ed754958e44)
+![image](https://github.com/user-attachments/assets/2b4cd130-84b0-4b49-aefe-07a36b8b936a)
+
 ### 4.2.2 コース選択
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/31b84956-d749-47dd-b139-60e1e3df130c)
+![image](https://github.com/user-attachments/assets/1a14bbd5-3a3a-40d0-9a45-48bbe2b9f94c)
+
 ### 4.2.3 ドローントラッキング開始
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/2628e5b3-472a-45eb-8596-ded724d2349f)
+![image](https://github.com/user-attachments/assets/141c72eb-fe00-4e56-85bf-9dbcc91143e4)
 
 ## 4.3 ドローン飛行
 ### 4.3.1 高度Reset
