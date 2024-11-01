@@ -78,16 +78,16 @@ NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。
 ![image](https://github.com/user-attachments/assets/a8d44a6a-90c6-425f-aa9a-bb2097fc7c0a)
 
 ## 3.4 H地点設定
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/d7ffa90f-a66b-401a-a1e3-fb8d94af7465)
+![image](https://github.com/user-attachments/assets/50ead7eb-01ba-4386-b44c-dfa0a70097c4)
 
 ## 3.5 A地点設定
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/45e4c597-8125-4f6a-995e-2cd4a8599d9e)
+![image](https://github.com/user-attachments/assets/cfdfbc3c-5a37-4074-9268-5da75c9deb8b)
 
 ## 3.6 残りの地点は自動設定
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/48d9ca94-19c6-4c23-b572-6040a3f85ff0)
+![image](https://github.com/user-attachments/assets/203abe06-be00-4c68-8b27-f95e47dbde70)
 
 ## 3.7 完了
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/9827de5a-8cc8-4d7c-ad47-05422c18d47b)
+![image](https://github.com/user-attachments/assets/b86ad1e4-166a-420f-8e2b-fd7e7fb6f474)
 
 # 4 ドローンコース飛行
 ## 4.1 COM接続し、RTK Fixed状態になることを確認
