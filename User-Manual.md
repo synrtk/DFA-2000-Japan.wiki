@@ -67,7 +67,7 @@ NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。
 
 # 3 飛行試験場の設定
 ## 3.1 COM接続し、RTK Fixed状態になることを確認
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/e2e6d815-26f0-4959-89ee-566ca6f02f24)
+![image](https://github.com/user-attachments/assets/e92f91d8-104d-411f-b5b5-dafe2b7d8325)
 
 ## 3.2 GPSアンテナの設定（Dual Mode)
 SMC+搭載のデュアルモードの場合、ドローンのアンテナ位置を設定すれば、設定値を利用しドローン 
