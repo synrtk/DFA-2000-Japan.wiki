@@ -14,7 +14,7 @@
 ### 1.2.2 RTK Device, Single/Dual選択
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/74b78cb7-e58b-4e75-9c37-4bd1e63d1b2a)
 ### 1.2.2 RTK Device, Single/Dual選択
-![jp_1_2_2](https://github.com/user-attachments/assets/c5f3b7ab-f132-4bc1-9dae-3e174d8521ae)
+![jp_1_2_2](https://github.com/user-attachments/assets/65a03aba-f0eb-46f3-b8ba-0081d559d7db)
 
 |![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/789a6d5b-1d7d-4fe5-8aea-08f99ea2c7c2)|![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/ebfeaeab-f058-4863-9474-aa08e4048b5e)|
 |:---:|:---:|
