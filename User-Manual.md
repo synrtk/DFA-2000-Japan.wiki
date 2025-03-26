@@ -12,9 +12,7 @@
 ### 1.2.1 設定クリック
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/9bfa7342-424a-4d6d-9735-5b5d15bfd851)
 ### 1.2.2 RTK Device, Single/Dual選択
-![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/74b78cb7-e58b-4e75-9c37-4bd1e63d1b2a)
-### 1.2.2 RTK Device, Single/Dual選択
-![jp_1_2_2](https://github.com/user-attachments/assets/65a03aba-f0eb-46f3-b8ba-0081d559d7db)
+![jp_1_2_2](https://github.com/user-attachments/assets/eb2bc902-174d-4484-b3e3-2b87970ce170)
 
 |![SYN-3000](https://github.com/user-attachments/assets/1760daba-eed8-4b3d-b519-271d41372da7)|
 |:---:|
