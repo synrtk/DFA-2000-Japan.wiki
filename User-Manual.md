@@ -20,6 +20,10 @@
 |:---:|:---:|
 |SMC-2000|SynRTK|
 
+|![SYN-3000](https://github.com/user-attachments/assets/fa10b74f-a5df-461a-aa6a-bdc89da3a0af)|
+|:---:|
+|SYN-3000|
+
 # 2 NTRIP設定およびRTK Fixed確認
 NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。 
 但し、NTRIP設定は一度行えば、COM接続時、以前の接続情報に自動接続する。
