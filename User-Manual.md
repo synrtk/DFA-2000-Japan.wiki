@@ -83,12 +83,18 @@ NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。
 ### 4.3.3 縦断面でドローンの高度・経路を確認
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/bf6a865a-0203-4015-b24a-40a272ac2be1)
 
+# 5 トラッキングファイル再生
+## 5.1 ファイル再生
+![jp_5_1](https://github.com/user-attachments/assets/cce0f6cf-3075-43d0-a17d-038f0d6b53cd)
 
-# 5 飛行試験場のプリセット
-## 5.1 飛行試験場の変更/削除/新規作成/書き出し(Export)/読み込み(Import)
+## 5.2 COM接続を解除せずにファイルを再生
+![jp_5_2](https://github.com/user-attachments/assets/75c4beb5-ca15-41a2-a309-2e5c1ae8fbb2)
+
+# 6 飛行試験場のプリセット
+## 6.1 飛行試験場の変更/削除/新規作成/書き出し(Export)/読み込み(Import)
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/28d895a1-7715-4a22-aa72-6fb532b4c3de)
 
-# 6 インストールファイルのダウンロード
+# 7 インストールファイルのダウンロード
 ![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/ff1a6226-ebda-48e2-9c90-c5086719449b)
 |![image](https://github.com/synrtk/DFA-2000-Japan/assets/149472847/cc348b6c-462b-4b34-a16d-65df46786ba7)|
 |:---:|
@@ -102,7 +108,7 @@ NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。
 
 ![image](https://github.com/user-attachments/assets/a3651d7d-b5e8-458a-9439-15d7797795b6)
 
-# 7. テレメトリードライバーのインストール (Installing the telemetry driver)
+# 8. テレメトリードライバーのインストール (Installing the telemetry driver)
 ノートパソコンあるいは、デスクトップパソコンでテレメトリーを利用するためには、次のドライバーをインストールする。
 
 (To use Telemetry on a Windows PC, please install the following driver.)
