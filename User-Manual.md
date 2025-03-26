@@ -72,6 +72,7 @@ NTRIPサーバーに接続し、RTK Fixed状態になることを確認する。
 
 ### 4.2.3 ドローントラッキング開始
 ![image](https://github.com/user-attachments/assets/141c72eb-fe00-4e56-85bf-9dbcc91143e4)
+![jp_4_2_3](https://github.com/user-attachments/assets/37d5678f-fc94-47d2-a2ea-389bb91b7a0b)
 
 ## 4.3 ドローン飛行
 ### 4.3.1 高度Reset
