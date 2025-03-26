@@ -20,7 +20,7 @@
 |:---:|:---:|
 |SMC-2000|SynRTK|
 
-|![SYN-3000](https://github.com/user-attachments/assets/fa10b74f-a5df-461a-aa6a-bdc89da3a0af)|
+|![SYN-3000](https://github.com/user-attachments/assets/1760daba-eed8-4b3d-b519-271d41372da7)|
 |:---:|
 |SYN-3000|
 
