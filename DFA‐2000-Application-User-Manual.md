@@ -1,5 +1,3 @@
-# DFA-2000 Application User Manual
-
 # 1. COM検索, RTK Device選択
 ## 1.1 COM検索
 新規タブレットに初めてDFA-2000 S/Wを設置する場合など、COMが未設定の場合、行う。
